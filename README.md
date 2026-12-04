@@ -57,3 +57,5 @@ I’m currently developing Throven, a self-hosted service platform that brings G
 <p align="center">
   <em>「惨めなら抵抗し、悔しいなら前に進もう。」</em>
 </p>
+
+See [LICENSING.md](LICENSING.md) for the license and its scope.
